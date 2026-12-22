@@ -12,10 +12,6 @@ from matplotlib.patches import Rectangle
 
 import common as c
 
-# Averaging domain as drawn in the published figure (degrees E, degrees N).
-# See DATA/README.md for the domain of each supplied satellite and ERA5 series.
-BOX_LON = (125, 130)
-BOX_LAT = (33, 38.5)
 # Approximate position of Yeongheung station, corrected by hand (lat, lon)
 FIX_YEONGHEUNG = (37.25, 126.47)
 
@@ -39,12 +35,12 @@ def main():
                    zorder=3, label=f"{name} ({len(sub)})")
 
     # Averaging domain of the satellite and reanalysis data
-    ax.add_patch(Rectangle((BOX_LON[0], BOX_LAT[0]), np.ptp(BOX_LON), np.ptp(BOX_LAT),
+    ax.add_patch(Rectangle((c.DOMAIN_LON[0], c.DOMAIN_LAT[0]), np.ptp(c.DOMAIN_LON), np.ptp(c.DOMAIN_LAT),
                            fill=False, edgecolor="black", linewidth=1.0,
                            linestyle="--", zorder=4))
-    ax.text(BOX_LON[1] - 0.08, BOX_LAT[0] + 0.08,
+    ax.text(c.DOMAIN_LON[1] - 0.08, c.DOMAIN_LAT[0] + 0.08,
             "Satellite and ERA5\naveraging domain\n"
-            f"({BOX_LON[0]}–{BOX_LON[1]}°E, {BOX_LAT[0]}–{BOX_LAT[1]}°N)",
+            f"({c.DOMAIN_LON[0]}–{c.DOMAIN_LON[1]}°E, {c.DOMAIN_LAT[0]}–{c.DOMAIN_LAT[1]}°N)",
             ha="right", va="bottom", fontsize=7, zorder=5)
 
     # Ulleung Island lies outside the domain

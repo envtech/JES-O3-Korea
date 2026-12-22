@@ -76,7 +76,13 @@ Commission nor ECMWF is responsible for any use of this information.
 
 ## Averaging domain
 
-The supplied MODIS, OMI and ERA5 series are averages over **125–130°E, 33–38°N**.
+The study domain is **125–130°E, 33–38.5°N** (`DOMAIN_LON` and `DOMAIN_LAT` in `PY/common.py`).
+The supplied series average the following cells and points of that domain:
+
+| Series | Resolution | Latitudes averaged |
+|---|---|---|
+| MODIS AOD, OMI UV | 1° cells | Cells lying entirely within the domain: centres 33.5–37.5°N, covering 33–38°N |
+| ERA5 | 0.25° points | 33.0–38.0°N; the points at 38.25 and 38.5°N are not included |
 
 ## XAI – archived machine-learning output
 

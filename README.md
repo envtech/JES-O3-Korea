@@ -65,6 +65,13 @@ with AOD). `TABLE_S9_UV_PREDICTION.py` trains the same models again. Subsampling
 depends on its version and the platform, so the scores of a new run differ slightly: XGBoost
 3.4.1 on Linux gives 0.432 and 0.437, the run used for the uncertainty analysis in Table S9c.
 
+## Scope of this version
+
+Version 1.0.0 covers Figs. 1–9, Tables 2–6, items 2, 6 and 10–13 of Table 7, Tables S4, S9 (a, c)
+and S10, and the data of Fig. S1. Scripts for the other supplementary items (Tables S2, S3,
+S5–S8, S9 (b, d), S11 and S13, Fig. S2 and the plot of Fig. S1) and for the remaining items of
+Table 7 will be added in later versions.
+
 ## Methods in brief
 
 - **Breakpoint.** April 2015 (Pettitt test on PM₁₀) separates the "pre" and "post" periods.

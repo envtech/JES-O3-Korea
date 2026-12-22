@@ -38,6 +38,10 @@ ERA5_CSV = DATA / "ERA5" / "ERA5_Korea_monthly_2004_2025.csv"
 MERGED_CSV = DATA / "ERA5" / "merged_monthly_analysis.csv"
 
 # ---------------------------------------------------------------- settings
+# Study domain of the satellite and ERA5 averages (degrees E, degrees N).
+# DATA/README.md lists the grid cells and points that enter each series.
+DOMAIN_LON = (125, 130)
+DOMAIN_LAT = (33, 38.5)
 BREAKPOINT = pd.Timestamp("2015-04-01")   # Pettitt breakpoint of PM10
 AIRKOREA_START = "2001-01-01"             # AirKorea and MODIS records
 UV_START = "2004-10-01"                   # OMI record; common period with ERA5
