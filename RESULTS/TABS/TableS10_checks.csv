@@ -1,0 +1,19 @@
+﻿check,value
+"K-means silhouette, K = 2",0.19637003945441933
+"K-means silhouette, K = 3",0.167401942481089
+"K-means silhouette, K = 4",0.17967762966186396
+"K-means silhouette, K = 5",0.16698391410871286
+"K-means silhouette, K = 6",0.15632655943066073
+"Silhouette of unstructured data, median",0.2164354647153689
+Share of unstructured sets with silhouette >= observed,0.98
+"ARI under resampling of months, median",0.8559826045686467
+"Gaussian mixture BIC, 1 component(s)",4616.849623928242
+"Gaussian mixture BIC, 2 component(s)",4615.204390492941
+"Gaussian mixture BIC, 3 component(s)",4754.115313907215
+"Gaussian mixture BIC, 4 component(s)",4847.93828563588
+"Gaussian mixture BIC, 5 component(s)",4952.118931783491
+"Gaussian mixture BIC, 6 component(s)",5108.607033203362
+Variance explained by PC1-PC3,0.7768620914689315
+"Kolmogorov-Smirnov p, PC1 before vs after",0.054626845748793874
+"Kolmogorov-Smirnov p, PC2 before vs after",0.14930217196009996
+"Kolmogorov-Smirnov p, PC3 before vs after",0.20367510961819701

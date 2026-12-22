@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+# Original boundary shapefile (173 MB) exceeds the GitHub file limit
+DATA/MAP/SGG_korea.*

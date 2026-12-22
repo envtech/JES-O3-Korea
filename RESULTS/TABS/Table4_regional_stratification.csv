@@ -1,0 +1,4 @@
+﻿group,n_provinces,O3_pre,O3_post,Ox_pre,Ox_post,provinces,O3_post_ci_low,O3_post_ci_high,Ox_post_ci_low,Ox_post_ci_high,unit,data_source
+High-NO2,9,0.519583981068547,0.6585668680131738,0.4186809635134919,-0.2908505332538918,Gyeonggi; Gwangju; Daegu; Daejeon; Busan; Seoul; Ulsan; Incheon; Chungbuk,,,,,ppb yr-1,station monthly means
+Low-NO2,8,0.3420756792926296,0.4207503584674426,0.14444349309283916,-0.2738544558948956,Gangwon; Gyeongnam; Gyeongbuk; Sejong; Jeonnam; Jeonbuk; Jeju; Chungnam,,,,,ppb yr-1,station monthly means
+Difference (high - low),17,,0.2378165095457312,,-0.01699607735899622,,0.040279526374090546,0.4316693835925505,-0.3570945299018307,0.16474618045711767,ppb yr-1,station monthly means
